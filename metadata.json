@@ -1,0 +1,6 @@
+{
+  "name": "VeloTube",
+  "description": "Modern YouTube client with Google OAuth 2.0 Device Flow sign-in, subscriptions, Shorts, Music, lossless FLAC & 4K downloads, and Media3 streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

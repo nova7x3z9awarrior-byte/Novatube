@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path name="velotube_downloads" path="Download/" />
+    <external-files-path name="velotube_music" path="Music/" />
+    <cache-path name="velotube_cache" path="." />
+</paths>
